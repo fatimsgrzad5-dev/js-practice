@@ -59,3 +59,34 @@ codingFact = favoriteLanguage + " is used by many developers ";
 console.log(codingFact);
 
 console.log("It was fun sharing these facts with you. Goodbye! - " + botName + " from " +  botLocation + ".");
+
+
+
+let adjective;
+let noun;
+let verb;
+let place;
+let adjective2;
+let noun2;
+adjective = "wonderful";
+noun = "developer";
+verb = "code";
+place = "course";
+adjective2 = "complicated";
+noun2 = "computer";
+
+let firstStory;
+firstStory = "Once upon a time, there was a(n) " + adjective + " " + noun + " who loved to eat " + noun2 + "." + " The " + noun + " lived in a " + place + " and had " + adjective2 + " nostrils that blew fire when it was " + verb + ".";
+console.log("First story: " + firstStory);
+
+adjective = "amazing";
+noun = "wifi";
+verb = "debug";
+place = "office";
+adjective2 = "nice"
+noun2 = "program"
+
+let secondStory;
+secondStory = "Once upon a time, there was a(n) " + adjective + " " + noun + " who loved to eat " + noun2 + ". The " + noun + " lived in a " + place + " and had " + adjective2 + " nostrils that blew fire when it was " + verb + ".";
+
+console.log("Second story: " + secondStory );
